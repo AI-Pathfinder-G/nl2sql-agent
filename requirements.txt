@@ -1,0 +1,11 @@
+oracledb==3.4.2
+python-dotenv==1.2.2
+requests==2.33.1
+fastapi==0.136.1
+uvicorn==0.46.0
+python-telegram-bot==20.3
+deepeval
+google-cloud-aiplatform
+google-genai
+ragas
+langchain-google-vertexai

@@ -1,0 +1,21 @@
+# 민감 정보
+.env
+gcp-key.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# 평가 캐시
+.deepeval/
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
